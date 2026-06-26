@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vimal Studio - Authentic Royal Indian Wedding Planner. Specializing in Rajputana Heritage Weddings, Sangeet, and Palace Destinations.">
+    <title>Vimal Studio | Authentic Royal Wedding Planners</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="light-mode">
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader-content">
+            <i class="fas fa-chess-rook ring-icon"></i>
+            <h2 class="loader-text">Vimal Studio</h2>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Floating Widgets -->
+    <a href="https://wa.me/919876543210" class="floating-whatsapp" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-vimal gold-text">Vimal</span>
+                <span class="logo-studio">Studio</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">Legacy</a></li>
+                    <li><a href="#venues" class="nav-link">Palaces</a></li>
+                    <li><a href="#services" class="nav-link">Offerings</a></li>
+                    <li><a href="#gallery" class="nav-link">Grandeur</a></li>
+                    <!-- Theme Toggle -->
+                    <li class="theme-toggle-wrapper">
+                        <input type="checkbox" id="themeToggle" class="theme-checkbox">
+                        <label for="themeToggle" class="theme-label">
+                            <i class="fas fa-moon"></i>
+                            <i class="fas fa-sun"></i>
+                            <div class="theme-ball"></div>
+                        </label>
+                    </li>
+                    <li><a href="#contact" class="nav-link btn-primary-outline">Court Us</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <div class="hero-badge scroll-reveal ornate-border-thin">Rajputana Heritage Planners</div>
+            <h1 class="hero-title scroll-reveal">The Grand Baraat.<br><span class="gold-text">A Royal Symphony.</span></h1>
+            <p class="hero-subtitle scroll-reveal">Curating India's most <span class="typing-text" data-words='["opulent", "authentic", "regal", "magnificent"]'></span><br>heritage weddings.</p>
+            <div class="hero-buttons scroll-reveal">
+                <a href="#contact" class="btn btn-gold ornate-btn">Begin Your Legacy</a>
+                <a href="#video-tour" class="btn btn-white-outline"><i class="fas fa-play-circle"></i> Royal Film</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats section-bg-gold ornate-border-top">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item scroll-reveal">
+                    <h3 class="counter" data-target="250">0</h3>
+                    <p>Grand Baraats</p>
+                </div>
+                <div class="stat-item scroll-reveal">
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Heritage Palaces</p>
+                </div>
+                <div class="stat-item scroll-reveal">
+                    <h3 class="counter" data-target="50">0</h3>
+                    <p>Royal Mandaps</p>
+                </div>
+                <div class="stat-item scroll-reveal">
+                    <h3 class="counter" data-target="100">0</h3>
+                    <p>% Authenticity</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-bg-mandala" id="about">
+        <div class="container about-container">
+            <div class="about-text scroll-reveal">
+                <h2 class="section-title">The Legacy of <span class="gold-text">Kings</span></h2>
+                <h3 class="section-subtitle mb-4">Authentic Indian Wedding Heritage</h3>
+                <p>At Vimal Studio, we do not just plan events; we orchestrate royal legacies. Specializing deeply in the Rajputana aesthetic, we bring the breathtaking grandeur of Indian history to your sacred Varmala.</p>
+                <p>From the rhythmic beats of the Dhol during your magnificent Baraat to the intricate floral embroidery of a heritage Mandap, every detail is treated with extreme reverence and unparalleled luxury.</p>
+                <a href="#services" class="btn btn-text mt-3">Explore Our Royal Offerings <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="about-image scroll-reveal tilt-card ornate-frame">
+                <img src="images/about_wedding.png" alt="Royal Wedding Decor" class="img-fluid rounded-image">
+                <div class="experience-badge gold-gradient ornate-badge">
+                    <span class="number">10+</span>
+                    <span class="text">Years of<br>Majesty</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How We Plan (Timeline) Section -->
+    <section class="process section-bg" id="process">
+        <div class="container">
+            <div class="section-header center scroll-reveal">
+                <h2 class="section-title">The <span class="gold-text">Royal Decree</span></h2>
+                <div class="divider ornate-divider"></div>
+                <p class="section-subtitle">The sacred journey of orchestrating your grand celebration.</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-icon"><i class="fas fa-om"></i></div>
+                    <div class="timeline-content">
+                        <h3>1. The Auspicious Meet</h3>
+                        <p>We begin over a cup of Kashmiri Kahwa, understanding the deeply rooted traditions and visions you desire.</p>
+                    </div>
+                </div>
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-icon"><i class="fas fa-scroll"></i></div>
+                    <div class="timeline-content">
+                        <h3>2. The Regal Blueprint</h3>
+                        <p>Our artisans sketch the Mandap, the Sangeet stage, and curate authentic royal motifs.</p>
+                    </div>
+                </div>
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-icon"><i class="fas fa-gem"></i></div>
+                    <div class="timeline-content">
+                        <h3>3. Elite Curation</h3>
+                        <p>We source the finest Zari fabrics, Marigold blooms, and secure iconic heritage venues.</p>
+                    </div>
+                </div>
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-icon"><i class="fas fa-crown"></i></div>
+                    <div class="timeline-content">
+                        <h3>4. The Coronation</h3>
+                        <p>A flawless, majestic execution of your Baraat, Varmala, and Phere under the starlit sky.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Royal Venues Section -->
+    <section class="venues section-bg-mandala" id="venues">
+        <div class="container">
+            <div class="section-header center scroll-reveal">
+                <h2 class="section-title">Iconic <span class="gold-text">Palaces</span></h2>
+                <div class="divider ornate-divider"></div>
+                <p class="section-subtitle">Exchange vows where Maharajas once ruled.</p>
+            </div>
+            
+            <div class="venues-grid">
+                <div class="venue-card scroll-reveal tilt-card ornate-frame">
+                    <div class="venue-img">
+                        <img src="images/gallery_1.png" alt="Taj Lake Palace Udaipur">
+                        <div class="venue-tag">Udaipur</div>
+                    </div>
+                    <div class="venue-info">
+                        <h3 class="gold-text-dark">Taj Lake Palace</h3>
+                        <p>A mesmerizing marble jewel floating in Lake Pichola, offering the ultimate regal Varmala backdrop.</p>
+                    </div>
+                </div>
+                <div class="venue-card scroll-reveal tilt-card ornate-frame">
+                    <div class="venue-img">
+                        <img src="images/about_wedding.png" alt="Umaid Bhawan Palace">
+                        <div class="venue-tag">Jodhpur</div>
+                    </div>
+                    <div class="venue-info">
+                        <h3 class="gold-text-dark">Umaid Bhawan Palace</h3>
+                        <p>Golden sandstone architecture providing unparalleled magnificence for your grand Baraat.</p>
+                    </div>
+                </div>
+                <div class="venue-card scroll-reveal tilt-card ornate-frame">
+                    <div class="venue-img">
+                        <img src="images/video_thumb.png" alt="Rambagh Palace">
+                        <div class="venue-tag">Jaipur</div>
+                    </div>
+                    <div class="venue-info">
+                        <h3 class="gold-text-dark">Rambagh Palace</h3>
+                        <p>The original residence of the Maharaja, surrounded by lush Mughal gardens for a truly royal Sangeet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-bg" id="services">
+        <div class="container">
+            <div class="section-header center scroll-reveal">
+                <h2 class="section-title">Our <span class="gold-text">Offerings</span></h2>
+                <div class="divider ornate-divider"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card scroll-reveal tilt-card ornate-card">
+                    <div class="service-icon"><i class="fas fa-chess-rook"></i></div>
+                    <h3>Heritage Venues</h3>
+                    <p>Securing the most exclusive palaces and forts across Rajasthan for your ceremonies.</p>
+                </div>
+                <div class="service-card scroll-reveal tilt-card ornate-card">
+                    <div class="service-icon"><i class="fas fa-drum"></i></div>
+                    <h3>The Grand Baraat</h3>
+                    <p>Elephants, vintage cars, and the rhythmic beat of authentic Punjabi Dhol players.</p>
+                </div>
+                <div class="service-card scroll-reveal tilt-card ornate-card">
+                    <div class="service-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Regal Mandap Design</h3>
+                    <p>Ornate floral architecture, Zardosi fabrics, and majestic crystal chandeliers.</p>
+                </div>
+                <div class="service-card scroll-reveal tilt-card ornate-card">
+                    <div class="service-icon"><i class="fas fa-video"></i></div>
+                    <h3>Cinematic Documentation</h3>
+                    <p>Capturing your royal legacy through Bollywood-style cinematography and candid stills.</p>
+                </div>
+                <div class="service-card scroll-reveal tilt-card ornate-card">
+                    <div class="service-icon"><i class="fas fa-music"></i></div>
+                    <h3>Sangeet & Entertainment</h3>
+                    <p>From Sufi singers to grand choreographed performances, lighting up your Sangeet night.</p>
+                </div>
+                <div class="service-card scroll-reveal tilt-card ornate-card">
+                    <div class="service-icon"><i class="fas fa-concierge-bell"></i></div>
+                    <h3>Atithi Devo Bhava</h3>
+                    <p>Flawless guest hospitality, ensuring every invitee is treated like absolute royalty.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Gallery Section -->
+    <section class="gallery section-bg-mandala" id="gallery">
+        <div class="container">
+            <div class="section-header center scroll-reveal">
+                <h2 class="section-title">A Glimpse of <span class="gold-text">Grandeur</span></h2>
+                <div class="divider ornate-divider"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item large scroll-reveal lightbox-trigger ornate-frame">
+                    <img src="images/gallery_1.png" alt="Royal Wedding Mandap">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>The Royal Mandap</h4>
+                            <p>Udaipur Palace</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal lightbox-trigger ornate-frame">
+                    <img src="images/gallery_1.png" alt="Bride and Groom">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>The Phere</h4>
+                            <p>Jaipur</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal lightbox-trigger ornate-frame">
+                    <img src="images/about_wedding.png" alt="Luxury Decor">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Mehendi Florals</h4>
+                            <p>New Delhi</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal lightbox-trigger ornate-frame">
+                    <img src="images/gallery_1.png" alt="Sangeet Night">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Sangeet Revelry</h4>
+                            <p>Jodhpur</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal lightbox-trigger ornate-frame">
+                    <img src="images/about_wedding.png" alt="Wedding Details">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Regal Details</h4>
+                            <p>Bikaner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="center-button mt-4 scroll-reveal text-center">
+                <a href="https://instagram.com" target="_blank" class="btn btn-gold-outline ornate-btn"><i class="fab fa-instagram"></i> View Royal Archives</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us & Video Showcase -->
+    <section class="why-choose-us section-bg" id="video-tour">
+        <div class="container">
+            <div class="split-layout">
+                <div class="video-container scroll-reveal tilt-card">
+                    <div class="video-wrapper ornate-frame">
+                        <img src="images/video_thumb.png" alt="Cinematic Wedding Video" class="img-fluid">
+                        <div class="play-button pulse-anim">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-content scroll-reveal">
+                    <h2 class="section-title">Why <span class="gold-text">Vimal Studio?</span></h2>
+                    <div class="divider left ornate-divider"></div>
+                    <ul class="feature-list mt-4">
+                        <li>
+                            <div class="feature-icon"><i class="fas fa-crown"></i></div>
+                            <div class="feature-text">
+                                <h4>Unmatched Heritage</h4>
+                                <p>Deep cultural roots blending seamlessly with modern ultra-luxury.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                            <div class="feature-text">
+                                <h4>Bespoke Curation</h4>
+                                <p>Every fabric, flower, and flavor is customized to your royal lineage.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div class="feature-text">
+                                <h4>Impeccable Trust</h4>
+                                <p>A massive team of artisans and planners ensuring absolute perfection.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages section-bg-mandala" id="packages">
+        <div class="container">
+            <div class="section-header center scroll-reveal">
+                <h2 class="section-title">Curated <span class="gold-text">Majesty</span></h2>
+                <div class="divider ornate-divider"></div>
+            </div>
+            
+            <div class="packages-grid">
+                <div class="package-card scroll-reveal tilt-card ornate-card">
+                    <div class="package-header">
+                        <h3>The Darbar</h3>
+                        <p class="gold-text-dark">Essential Elegance</p>
+                    </div>
+                    <div class="package-body">
+                        <ul>
+                            <li><i class="fas fa-om gold-text"></i> Venue & Mandap Styling</li>
+                            <li><i class="fas fa-om gold-text"></i> Traditional Baraat Setup</li>
+                            <li><i class="fas fa-om gold-text"></i> Photography & Video (2 Days)</li>
+                            <li><i class="fas fa-om gold-text"></i> Vendor Orchestration</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="#contact" class="btn btn-gold-outline btn-full ornate-btn">Inquire Now</a>
+                    </div>
+                </div>
+
+                <div class="package-card featured scroll-reveal ornate-frame tilt-card emerald-accent">
+                    <div class="popular-badge gold-gradient">Most Desired</div>
+                    <div class="package-header">
+                        <h3 class="gold-text">The Maharaja</h3>
+                        <p>Complete Royal Experience</p>
+                    </div>
+                    <div class="package-body">
+                        <ul>
+                            <li><i class="fas fa-om gold-text"></i> Complete Palace Planning</li>
+                            <li><i class="fas fa-om gold-text"></i> Premium Heritage Decor</li>
+                            <li><i class="fas fa-om gold-text"></i> Cinematic Storytelling</li>
+                            <li><i class="fas fa-om gold-text"></i> Elite Sangeet Entertainment</li>
+                            <li><i class="fas fa-om gold-text"></i> Atithi (Guest) Hospitality</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="#contact" class="btn btn-gold btn-full ornate-btn">Inquire Now</a>
+                    </div>
+                </div>
+
+                <div class="package-card scroll-reveal tilt-card ornate-card">
+                    <div class="package-header">
+                        <h3>The Rajputana</h3>
+                        <p class="gold-text-dark">Unmatched Grandeur</p>
+                    </div>
+                    <div class="package-body">
+                        <ul>
+                            <li><i class="fas fa-om gold-text"></i> Exclusive Fort Buyout</li>
+                            <li><i class="fas fa-om gold-text"></i> Bespoke Floral Architecture</li>
+                            <li><i class="fas fa-om gold-text"></i> Celebrity Artist Management</li>
+                            <li><i class="fas fa-om gold-text"></i> VIP Protocol & Logistics</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="#contact" class="btn btn-gold-outline btn-full ornate-btn">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Multi-Step Booking Wizard -->
+    <section class="wizard-section section-bg" id="contact">
+        <div class="container">
+            <div class="wizard-container scroll-reveal ornate-frame">
+                <div class="wizard-header ruby-maroon-bg text-center">
+                    <h2 class="section-title text-light mb-2">Summon the <span class="gold-text">Courtiers</span></h2>
+                    <p class="text-light opacity-80">Book a personalized royal consultation with our master planners.</p>
+                    <div class="wizard-progress mt-4">
+                        <div class="step-indicator active">1</div>
+                        <div class="step-line"></div>
+                        <div class="step-indicator">2</div>
+                        <div class="step-line"></div>
+                        <div class="step-indicator">3</div>
+                    </div>
+                </div>
+                
+                <div class="wizard-body">
+                    <form id="wizardForm">
+                        <!-- Step 1 -->
+                        <div class="wizard-step active" id="step-1">
+                            <h3 class="mb-4 text-center ornate-text">The Royal Couple</h3>
+                            <div class="form-group">
+                                <label>Names of the Bride & Groom</label>
+                                <input type="text" name="names" placeholder="e.g. Maharaja Rahul & Maharani Priya" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Royal Scroll (Email)</label>
+                                <input type="email" name="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Messenger (Phone)</label>
+                                <input type="tel" name="phone" placeholder="+91" required>
+                            </div>
+                            <div class="wizard-footer">
+                                <div></div>
+                                <button type="button" class="btn btn-gold btn-next ornate-btn">Proceed <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="wizard-step" id="step-2">
+                            <h3 class="mb-4 text-center ornate-text">The Grand Vision</h3>
+                            <div class="form-group">
+                                <label>Preferred Heritage Style</label>
+                                <select name="style" required>
+                                    <option value="" disabled selected>Select Era</option>
+                                    <option value="rajputana">Classic Rajputana</option>
+                                    <option value="mughal">Mughal Opulence</option>
+                                    <option value="contemporary">Modern Royal</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Expected Courtiers (Guests)</label>
+                                <select name="guests" required>
+                                    <option value="" disabled selected>Select Count</option>
+                                    <option value="100">Intimate (Up to 150)</option>
+                                    <option value="300">Grand (150 - 400)</option>
+                                    <option value="500">Majestic (400+)</option>
+                                </select>
+                            </div>
+                            <div class="wizard-footer">
+                                <button type="button" class="btn btn-white-outline btn-prev ornate-btn" style="color: var(--color-dark); border-color: var(--color-dark);"><i class="fas fa-arrow-left"></i> Back</button>
+                                <button type="button" class="btn btn-gold btn-next ornate-btn">Proceed <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="wizard-step" id="step-3">
+                            <h3 class="mb-4 text-center ornate-text">Final Decrees</h3>
+                            <div class="form-group">
+                                <label>Auspicious Month/Year</label>
+                                <input type="text" name="month" placeholder="e.g. December 2026" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Specific Royal Requests?</label>
+                                <textarea name="requests" rows="3" placeholder="Tell us about the Baraat, the Mandap..."></textarea>
+                            </div>
+                            <div class="wizard-footer">
+                                <button type="button" class="btn btn-white-outline btn-prev ornate-btn" style="color: var(--color-dark); border-color: var(--color-dark);"><i class="fas fa-arrow-left"></i> Back</button>
+                                <button type="submit" class="btn btn-gold ornate-btn">Seal the Decree</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Success Message -->
+                        <div class="wizard-success text-center">
+                            <i class="fas fa-check-circle gold-text mb-3" style="font-size: 4rem;"></i>
+                            <h3 class="ornate-text">Decree Sealed!</h3>
+                            <p class="mt-2">Our master planners will be in touch with you shortly.</p>
+                            <p class="booking-ref mt-2" style="font-size:0.85rem;color:#888;"></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-bg" id="testimonials">
+        <div class="container">
+            <div class="section-header center scroll-reveal">
+                <h2 class="section-title">Royal <span class="gold-text">Voices</span></h2>
+                <div class="divider ornate-divider"></div>
+                <p class="section-subtitle">Words from the families who trusted us with their legacy.</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-slide active">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial-quote">"Vimal Studio transformed our dream of a palace wedding into an extraordinary reality. Every single detail — from the Grand Baraat to the Phere — was executed with breathtaking perfection. We felt like true royalty."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div><strong>Rahul & Priya Sharma</strong><br><span>Rambagh Palace, Jaipur — 2025</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial-quote">"The attention to cultural detail was beyond anything we imagined. Our Sangeet night was a once-in-a-lifetime experience, with performances that moved our entire family to tears. Vimal Studio is incomparable."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div><strong>Arjun & Divya Mehta</strong><br><span>Umaid Bhawan, Jodhpur — 2025</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial-quote">"From the moment we met the Vimal Studio team, we knew our wedding was in the finest hands. The Mandap design was straight from a Maharaja's court. We are eternally grateful."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div><strong>Vikram & Ananya Kapoor</strong><br><span>Taj Lake Palace, Udaipur — 2024</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-nav testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="testimonial-dots">
+                        <span class="testimonial-dot active"></span>
+                        <span class="testimonial-dot"></span>
+                        <span class="testimonial-dot"></span>
+                    </div>
+                    <button class="testimonial-nav testimonial-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability Countdown -->
+    <section class="countdown-section section-bg-gold ornate-border-top">
+        <div class="container text-center">
+            <div class="scroll-reveal">
+                <h2 class="section-title" style="color:#2A1B18;">Peak Season <span style="font-style:italic;">Begins In</span></h2>
+                <p style="color:#3E2723; font-family:'Playfair Display',serif; font-style:italic; margin-bottom:30px;">Book your palace now — only a limited number of Royal weddings are accepted each season.</p>
+                <div id="countdown-display" class="countdown-display"></div>
+                <a href="#contact" class="btn btn-gold mt-4" style="margin-top:30px; border:2px solid #2A1B18;">Reserve Your Date Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section section-bg-mandala">
+        <div class="container">
+            <div class="newsletter-box scroll-reveal ornate-frame">
+                <div class="newsletter-content">
+                    <i class="fas fa-envelope-open-text" style="font-size:2.5rem;color:var(--color-primary-dark);margin-bottom:15px;"></i>
+                    <h2 class="section-title">Join the <span class="gold-text">Royal Circle</span></h2>
+                    <p>Receive exclusive invitations to royal wedding showcases, inspiration galleries, and early booking privileges.</p>
+                </div>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="Your Royal Email Address" required>
+                    <button type="submit" class="btn btn-gold ornate-btn"><i class="fas fa-crown"></i> Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 class="gold-text" style="font-size:2rem;font-family:'Cinzel',serif;">Vimal Studio</h3>
+                    <p style="color:rgba(255,250,240,0.6); font-family:'Playfair Display',serif; font-style:italic; margin-top:10px;">Orchestrating Royal Indian Heritage since 2015.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919876543210" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Access</h4>
+                    <ul>
+                        <li><a href="#about">Our Legacy</a></li>
+                        <li><a href="#venues">Iconic Palaces</a></li>
+                        <li><a href="#services">Offerings</a></li>
+                        <li><a href="#gallery">Grandeur Gallery</a></li>
+                        <li><a href="#packages">Curated Packages</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Palace Weddings</a></li>
+                        <li><a href="#services">The Grand Baraat</a></li>
+                        <li><a href="#services">Sangeet Nights</a></li>
+                        <li><a href="#services">Cinematography</a></li>
+                        <li><a href="#services">Destination Planning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Royal Court</h4>
+                    <p><i class="fas fa-phone"></i> &nbsp;+91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> &nbsp;royal@vimalstudio.in</p>
+                    <p><i class="fas fa-map-marker-alt"></i> &nbsp;Jaipur, Rajasthan, India</p>
+                    <a href="admin.html" style="display:inline-block; margin-top:15px; font-size:0.8rem; color:rgba(255,250,240,0.3); text-decoration:none;">Staff Portal</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vimal Studio. All rights reserved. Crafting India's most authentic Royal Weddings.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="lightbox" id="video-modal">
+        <span class="lightbox-close" id="video-modal-close">&times;</span>
+        <div class="video-modal-content">
+            <iframe id="royal-video" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
